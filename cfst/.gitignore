@@ -1,0 +1,5 @@
+data/*.log
+data/*.md
+web/
+cron-cfst.sh
+cfst-yt-master.sh
