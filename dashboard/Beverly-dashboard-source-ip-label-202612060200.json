@@ -4,7 +4,7 @@
   "app": "metacubexd",
   "sourceKey": "clientSourceIPTags",
   "sourceFormat": "metacubexd",
-  "exportedAt": "2026-12-04T18:20:21.",
+  "exportedAt": "2026-12-05T18:10:36.",
   "count": 63,
   "normalizedData": [
     {
@@ -245,7 +245,7 @@
     },
     {
       "sourceIP": "192.168.12.5",
-      "tagName": "rea"
+      "tagName": "REA"
     },
     {
       "sourceIP": "192.168.90.110",

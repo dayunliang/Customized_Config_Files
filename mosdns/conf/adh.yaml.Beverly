@@ -1839,7 +1839,7 @@ clients:
         schedule:
           time_zone: Asia/Shanghai
         ids: []
-      name: "rea"
+      name: "REA"
       ids:
         - "192.168.12.5"
         - "00:0c:29:63:2d:51"
