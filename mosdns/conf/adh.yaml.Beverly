@@ -946,10 +946,10 @@ clients:
         schedule:
           time_zone: Asia/Shanghai
         ids: []
-      name: "Device-00:0c:29:7e:f9:a6"
+      name: "Device-00:0c:29:3e:62:3a"
       ids:
         - "192.168.12.1"
-        - "00:0c:29:7e:f9:a6"
+        - "00:0c:29:3e:62:3a"
       tags: []
       upstreams: []
       upstreams_cache_size: 0
