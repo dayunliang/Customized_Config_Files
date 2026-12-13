@@ -1365,10 +1365,10 @@ clients:
         schedule:
           time_zone: Asia/Shanghai
         ids: []
-      name: "Riviera-2nd-Router"
+      name: "Device-00:0c:29:a0:c4:3b"
       ids:
         - "10.29.90.111"
-        - "00:0c:29:eb:e5:22"
+        - "00:0c:29:a0:c4:3b"
       tags: []
       upstreams: []
       upstreams_cache_size: 0

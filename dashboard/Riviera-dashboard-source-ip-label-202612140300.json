@@ -4,7 +4,7 @@
   "app": "metacubexd",
   "sourceKey": "clientSourceIPTags",
   "sourceFormat": "metacubexd",
-  "exportedAt": "2026-12-12T19:00:05.",
+  "exportedAt": "2026-12-13T19:00:03.",
   "count": 53,
   "normalizedData": [
     {
@@ -177,7 +177,7 @@
     },
     {
       "sourceIP": "10.29.90.111",
-      "tagName": "Riviera-2nd-Router"
+      "tagName": "Device-00:0c:29:a0:c4:3b"
     },
     {
       "sourceIP": "10.29.50.113",
