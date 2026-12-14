@@ -4,8 +4,8 @@
   "app": "metacubexd",
   "sourceKey": "clientSourceIPTags",
   "sourceFormat": "metacubexd",
-  "exportedAt": "2026-12-13T19:00:03.",
-  "count": 53,
+  "exportedAt": "2026-12-14T19:00:02.",
+  "count": 54,
   "normalizedData": [
     {
       "sourceIP": "10.29.2.80",
@@ -218,6 +218,10 @@
     {
       "sourceIP": "10.29.90.110",
       "tagName": "ShadowtkiiPhone"
+    },
+    {
+      "sourceIP": "10.29.90.113",
+      "tagName": "Watch"
     }
   ]
 }
