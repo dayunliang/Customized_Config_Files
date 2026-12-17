@@ -4,8 +4,8 @@
   "app": "metacubexd",
   "sourceKey": "clientSourceIPTags",
   "sourceFormat": "metacubexd",
-  "exportedAt": "2026-12-16T19:00:02.",
-  "count": 54,
+  "exportedAt": "2026-12-17T19:00:03.",
+  "count": 52,
   "normalizedData": [
     {
       "sourceIP": "10.29.2.80",
@@ -101,7 +101,7 @@
     },
     {
       "sourceIP": "10.29.90.103",
-      "tagName": "Homatics_Box"
+      "tagName": "Device-00:0c:29:a0:c4:3b"
     },
     {
       "sourceIP": "10.29.90.107",
@@ -176,10 +176,6 @@
       "tagName": "vivo-Y5s"
     },
     {
-      "sourceIP": "10.29.90.111",
-      "tagName": "Device-00:0c:29:a0:c4:3b"
-    },
-    {
       "sourceIP": "10.29.50.113",
       "tagName": "qdhkl-gateway-b19_mibtEBC3"
     },
@@ -192,12 +188,8 @@
       "tagName": "MiAiSoundbox-L16A"
     },
     {
-      "sourceIP": "10.29.80.101",
-      "tagName": "JulieWuone18Pro"
-    },
-    {
       "sourceIP": "10.29.80.102",
-      "tagName": "iPad"
+      "tagName": "JulieWuone18Pro"
     },
     {
       "sourceIP": "10.29.2.101",
