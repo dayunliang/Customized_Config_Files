@@ -4,8 +4,8 @@
   "app": "metacubexd",
   "sourceKey": "clientSourceIPTags",
   "sourceFormat": "metacubexd",
-  "exportedAt": "2026-12-19T19:00:08.",
-  "count": 55,
+  "exportedAt": "2026-12-20T19:00:04.",
+  "count": 54,
   "normalizedData": [
     {
       "sourceIP": "10.29.2.80",
@@ -184,10 +184,6 @@
       "tagName": "MiAiSoundbox-L16A"
     },
     {
-      "sourceIP": "10.29.80.102",
-      "tagName": "JulieWuone18Pro"
-    },
-    {
       "sourceIP": "10.29.2.101",
       "tagName": "U7-Lite"
     },
@@ -220,12 +216,12 @@
       "tagName": "Device-06:ea:02:39:38:52"
     },
     {
-      "sourceIP": "10.29.80.105",
-      "tagName": "Device-4a:b2:4b:30:6a:0c"
-    },
-    {
       "sourceIP": "10.29.90.103",
       "tagName": "Homatics_Box"
+    },
+    {
+      "sourceIP": "10.29.80.104",
+      "tagName": "JulieWuone18Pro"
     }
   ]
 }
