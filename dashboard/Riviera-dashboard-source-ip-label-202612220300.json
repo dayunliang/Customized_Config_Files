@@ -4,8 +4,8 @@
   "app": "metacubexd",
   "sourceKey": "clientSourceIPTags",
   "sourceFormat": "metacubexd",
-  "exportedAt": "2026-12-20T19:00:04.",
-  "count": 54,
+  "exportedAt": "2026-12-21T19:00:03.",
+  "count": 55,
   "normalizedData": [
     {
       "sourceIP": "10.29.2.80",
@@ -220,8 +220,12 @@
       "tagName": "Homatics_Box"
     },
     {
-      "sourceIP": "10.29.80.104",
+      "sourceIP": "10.29.80.102",
       "tagName": "JulieWuone18Pro"
+    },
+    {
+      "sourceIP": "10.29.80.106",
+      "tagName": "iPad"
     }
   ]
 }
