@@ -4,8 +4,8 @@
   "app": "metacubexd",
   "sourceKey": "clientSourceIPTags",
   "sourceFormat": "metacubexd",
-  "exportedAt": "2026-12-22T19:00:03.",
-  "count": 56,
+  "exportedAt": "2026-12-23T19:00:03.",
+  "count": 54,
   "normalizedData": [
     {
       "sourceIP": "10.29.2.80",
@@ -192,16 +192,12 @@
       "tagName": "大客厅-AP"
     },
     {
-      "sourceIP": "10.29.90.112",
-      "tagName": "Mac-1"
-    },
-    {
       "sourceIP": "10.29.50.111",
       "tagName": "XiaoAiTongXueX8F"
     },
     {
       "sourceIP": "10.29.90.110",
-      "tagName": "ShadowtkiiPhone"
+      "tagName": "Mac-1"
     },
     {
       "sourceIP": "10.29.90.113",
@@ -214,10 +210,6 @@
     {
       "sourceIP": "10.29.80.103",
       "tagName": "Device-06:ea:02:39:38:52"
-    },
-    {
-      "sourceIP": "10.29.90.103",
-      "tagName": "Homatics_Box"
     },
     {
       "sourceIP": "10.29.80.106",
