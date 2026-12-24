@@ -4,8 +4,8 @@
   "app": "metacubexd",
   "sourceKey": "clientSourceIPTags",
   "sourceFormat": "metacubexd",
-  "exportedAt": "2026-12-23T19:00:03.",
-  "count": 54,
+  "exportedAt": "2026-12-24T19:00:12.",
+  "count": 55,
   "normalizedData": [
     {
       "sourceIP": "10.29.2.80",
@@ -217,11 +217,15 @@
     },
     {
       "sourceIP": "10.29.80.101",
-      "tagName": "JulieWuone18Pro"
+      "tagName": "vivo-Y52t"
     },
     {
       "sourceIP": "10.29.80.104",
       "tagName": "Device-4a:b2:4b:30:6a:0c"
+    },
+    {
+      "sourceIP": "10.29.90.103",
+      "tagName": "Homatics_Box"
     }
   ]
 }
