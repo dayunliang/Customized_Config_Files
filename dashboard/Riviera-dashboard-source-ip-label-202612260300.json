@@ -4,8 +4,8 @@
   "app": "metacubexd",
   "sourceKey": "clientSourceIPTags",
   "sourceFormat": "metacubexd",
-  "exportedAt": "2026-12-24T19:00:12.",
-  "count": 55,
+  "exportedAt": "2026-12-25T19:00:03.",
+  "count": 54,
   "normalizedData": [
     {
       "sourceIP": "10.29.2.80",
@@ -200,10 +200,6 @@
       "tagName": "Mac-1"
     },
     {
-      "sourceIP": "10.29.90.113",
-      "tagName": "Watch"
-    },
-    {
       "sourceIP": "10.29.90.111",
       "tagName": "Device-00:0c:29:a0:c4:3b"
     },
@@ -224,8 +220,8 @@
       "tagName": "Device-4a:b2:4b:30:6a:0c"
     },
     {
-      "sourceIP": "10.29.90.103",
-      "tagName": "Homatics_Box"
+      "sourceIP": "10.29.90.112",
+      "tagName": "Watch"
     }
   ]
 }
