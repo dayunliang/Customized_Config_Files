@@ -4,8 +4,8 @@
   "app": "metacubexd",
   "sourceKey": "clientSourceIPTags",
   "sourceFormat": "metacubexd",
-  "exportedAt": "2026-12-25T18:00:04.",
-  "count": 63,
+  "exportedAt": "2026-12-26T18:00:01.",
+  "count": 66,
   "normalizedData": [
     {
       "sourceIP": "192.168.122.254",
@@ -233,7 +233,7 @@
     },
     {
       "sourceIP": "192.168.80.101",
-      "tagName": "JulieWuone18Pro"
+      "tagName": "vivo-Y52t"
     },
     {
       "sourceIP": "192.168.90.102",
@@ -258,6 +258,18 @@
     {
       "sourceIP": "192.168.50.114",
       "tagName": "BW0759808"
+    },
+    {
+      "sourceIP": "192.168.80.102",
+      "tagName": "Device-4a:b2:4b:30:6a:0c"
+    },
+    {
+      "sourceIP": "192.168.80.105",
+      "tagName": "CLS-AL00"
+    },
+    {
+      "sourceIP": "192.168.90.104",
+      "tagName": "AndyDasone18Duo"
     }
   ]
 }

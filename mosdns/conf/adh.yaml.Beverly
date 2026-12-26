@@ -1755,10 +1755,10 @@ clients:
         schedule:
           time_zone: Asia/Shanghai
         ids: []
-      name: "JulieWuone18Pro"
+      name: "vivo-Y52t"
       ids:
         - "192.168.80.101"
-        - "50:3b:70:d9:80:cf"
+        - "56:cb:dd:dd:2b:dc"
       tags: []
       upstreams: []
       upstreams_cache_size: 0
@@ -1927,6 +1927,90 @@ clients:
       ids:
         - "192.168.50.114"
         - "f4:70:18:9a:ee:ab"
+      tags: []
+      upstreams: []
+      upstreams_cache_size: 0
+      upstreams_cache_enabled: false
+      use_global_settings: true
+      filtering_enabled: false
+      parental_enabled: false
+      safesearch_enabled: false
+      use_global_blocked_services: true
+      ignore_querylog: false
+      ignore_statistics: false
+    - safe_search:
+        enabled: false
+        bing: true
+        duckduckgo: true
+        ecosia: true
+        google: true
+        pixabay: true
+        yandex: true
+        youtube: true
+      blocked_services:
+        schedule:
+          time_zone: Asia/Shanghai
+        ids: []
+      name: "Device-4a:b2:4b:30:6a:0c"
+      ids:
+        - "192.168.80.102"
+        - "4a:b2:4b:30:6a:0c"
+      tags: []
+      upstreams: []
+      upstreams_cache_size: 0
+      upstreams_cache_enabled: false
+      use_global_settings: true
+      filtering_enabled: false
+      parental_enabled: false
+      safesearch_enabled: false
+      use_global_blocked_services: true
+      ignore_querylog: false
+      ignore_statistics: false
+    - safe_search:
+        enabled: false
+        bing: true
+        duckduckgo: true
+        ecosia: true
+        google: true
+        pixabay: true
+        yandex: true
+        youtube: true
+      blocked_services:
+        schedule:
+          time_zone: Asia/Shanghai
+        ids: []
+      name: "CLS-AL00"
+      ids:
+        - "192.168.80.105"
+        - "02:65:4b:67:52:ea"
+      tags: []
+      upstreams: []
+      upstreams_cache_size: 0
+      upstreams_cache_enabled: false
+      use_global_settings: true
+      filtering_enabled: false
+      parental_enabled: false
+      safesearch_enabled: false
+      use_global_blocked_services: true
+      ignore_querylog: false
+      ignore_statistics: false
+    - safe_search:
+        enabled: false
+        bing: true
+        duckduckgo: true
+        ecosia: true
+        google: true
+        pixabay: true
+        yandex: true
+        youtube: true
+      blocked_services:
+        schedule:
+          time_zone: Asia/Shanghai
+        ids: []
+      name: "AndyDasone18Duo"
+      ids:
+        - "192.168.90.104"
+        - "5c:b8:b7:0c:4e:f9"
       tags: []
       upstreams: []
       upstreams_cache_size: 0
