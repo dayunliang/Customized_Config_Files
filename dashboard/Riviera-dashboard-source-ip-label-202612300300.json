@@ -4,7 +4,7 @@
   "app": "metacubexd",
   "sourceKey": "clientSourceIPTags",
   "sourceFormat": "metacubexd",
-  "exportedAt": "2026-12-28T19:00:04.",
+  "exportedAt": "2026-12-29T19:00:03.",
   "count": 53,
   "normalizedData": [
     {
@@ -208,16 +208,16 @@
       "tagName": "Watch"
     },
     {
-      "sourceIP": "10.29.90.103",
-      "tagName": "Device-00:0c:29:a0:c4:3b"
-    },
-    {
       "sourceIP": "10.29.80.105",
       "tagName": "iPad"
     },
     {
       "sourceIP": "10.29.50.111",
-      "tagName": "XiaoAiTongXueX8F"
+      "tagName": "Device-00:0c:29:a0:c4:3b"
+    },
+    {
+      "sourceIP": "10.29.80.102",
+      "tagName": "Device-4a:b2:4b:30:6a:0c"
     }
   ]
 }
