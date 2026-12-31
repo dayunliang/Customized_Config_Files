@@ -4,8 +4,8 @@
   "app": "metacubexd",
   "sourceKey": "clientSourceIPTags",
   "sourceFormat": "metacubexd",
-  "exportedAt": "2026-12-30T19:00:05.",
-  "count": 54,
+  "exportedAt": "2026-12-31T19:00:02.",
+  "count": 56,
   "normalizedData": [
     {
       "sourceIP": "10.29.2.80",
@@ -222,6 +222,14 @@
     {
       "sourceIP": "10.29.90.103",
       "tagName": "Homatics_Box"
+    },
+    {
+      "sourceIP": "10.10.20.3",
+      "tagName": "VPN: Andy Da-1"
+    },
+    {
+      "sourceIP": "10.29.50.111",
+      "tagName": "XiaoAiTongXueX8F"
     }
   ]
 }
